@@ -1,0 +1,44 @@
+
+[
+  
+  {
+    "id": 1,
+    "subtitle": "iPhone 14 Series",
+    "title": "Up to 10%",
+    "title2": "off Voucher",
+    "image": "../../public/slider/herosliderphoto1.png",
+    "button": "Shop Now"
+  },
+  {
+    "id": 2,
+    "subtitle": "PlayStation 5",
+    "title": "Up to 30%",
+    "title2": "off Voucher",
+    "image": "../../public/slider/herosliderphoto2.png",
+    "button": "Shop Now"
+  },
+  {
+    "id": 3,
+    "subtitle": "Women's Collection",
+    "title": "New Season",
+    "title2": "Arrivals",
+    "image": "../../public/slider/herosliderphoto3.png",
+    "button": "Shop Now"
+  },
+  {
+    "id": 4,
+    "subtitle": "Amazon Echo",
+    "title": "Smart Home",
+    "title2": "Deals",
+    "image": "../../public/slider/herosliderphoto4.png",
+    "button": "Shop Now"
+  },
+  {
+    "id": 5,
+    "subtitle": "Perfume Collection",
+    "title": "Up to 25%",
+    "title2": "off Voucher",
+    "image": "../../public/slider/herosliderphoto5.png",
+    "button": "Shop Now"
+  }
+]
