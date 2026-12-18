@@ -2,9 +2,9 @@ import React from 'react'
 
 function Footer() {
   return (
-    <>
-     Shahinin componenti Ugurlar Shahin yaparsinnn:)
-    </>
+    <div className='mt-[20vh]'>
+      Footer
+    </div>
   )
 }
 
