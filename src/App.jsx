@@ -9,9 +9,11 @@ import Wishlist from './pages/wishlist/Wishlist';
 import Basket from './pages/basket/Basket';
 import Detail from './pages/detail/Detail';
 
+
 function App() {
   return (
     <>
+  
      <BrowserRouter>
       <Routes>
        <Route path='/' element={<MainLayout/>}>
