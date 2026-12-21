@@ -8,23 +8,25 @@ import SignUp from './pages/signup/SignUp';
 import Wishlist from './pages/wishlist/Wishlist';
 import Basket from './pages/basket/Basket';
 import Detail from './pages/detail/Detail';
+import Delivery from './components/delivery/Delivery';
 
 function App() {
   return (
     <>
-     <BrowserRouter>
-      <Routes>
-       <Route path='/' element={<MainLayout/>}>
-         <Route index element={<Home />} />
-         <Route path="/contact" element={<Contact />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/signup" element={<SignUp />} />
-        <Route path="/wishlist" element={<Wishlist />} />
-        <Route path="/basket" element={<Basket />} />
-        <Route path="/detail/:id" element={<Detail />} />
-       </Route>
-      </Routes>
-    </BrowserRouter>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<MainLayout />}>
+            <Route index element={<Home />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/signup" element={<SignUp />} />
+            <Route path="/wishlist" element={<Wishlist />} />
+            <Route path="/basket" element={<Basket />} />
+            <Route path="/detail/:id" element={<Detail />} />
+            <Route path="/delivery" element={<Delivery />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }
