@@ -8,6 +8,7 @@ import SignUp from './pages/signup/SignUp';
 import Wishlist from './pages/wishlist/Wishlist';
 import Basket from './pages/basket/Basket';
 import Detail from './pages/detail/Detail';
+import Delivery from './components/delivery/Delivery';
 
 
 function App() {
