@@ -2,7 +2,7 @@ import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { FaArrowLeftLong, FaArrowRightLong } from "react-icons/fa6";
 import Card from "../card/Card";
-
+import product from "../../data/product.json";
 function Flash() {
   const [time, setTime] = useState({
     days: 3,
@@ -51,19 +51,24 @@ function Flash() {
     return () => clearInterval(interval);
   }, []);
 
-  const [data, setData] = useState([]);
-  async function getData() {
-    const res = await axios.get("/src/data/flash.json");
-    const data = res.data;
-    setData(data);
-  }
-  useEffect(() => {
-    getData();
-  }, []);
+  // const [data, setData] = useState([]);
+  // async function getData() {
+  //   const res = await axios.get("/src/data/products.json");
+  //   const data = res.data;
+  //   console.log(res.data);
+    
+  //   setData(data);
+  // }
+  // useEffect(() => {
+  //   getData();
+  // }, []);
+  const flashProducts = product.filter((item) =>
+    item.sections.includes("FlashSales"),
+  );
 
   // const [liked, setLiked] = useState(false);
   return (
-    <div className="w-[79%] m-auto pt-[8%]">
+    <div className="w-[80%] m-auto pt-[8%]">
       <div className="flex gap-2 items-center">
         <div className="w-4 h-8 bg-red-600 rounded-md"></div>
         <p className="text-red-600 font-semibold text-[12px]">Today's</p>
@@ -71,7 +76,7 @@ function Flash() {
 
       <div className="flex items-center justify-between mt-3">
         <div className="flex items-end gap-15">
-          <h1 className="text-[30px] font-semibold">Flash Sales</h1>
+          <h1 className="text-[28px] font-semibold">Flash Sales</h1>
 
           <div className="flex items-end gap-2">
             <div className="flex flex-col">
@@ -108,7 +113,7 @@ function Flash() {
               </p>
             </div>
           </div>
-        </div>np
+        </div>
         <div className="flex gap-3">
           <div className="flex items-center justify-center w-10 h-10 rounded-full bg-[#F5F5F5] cursor-pointer">
             <FaArrowLeftLong />
@@ -121,15 +126,16 @@ function Flash() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-[3%]">
-        {data.map((item) => (
+        {flashProducts.map((item) => (
           <Card key={item.id} item={item} />
         ))}
       </div>
       <div className="flex justify-center mt-10">
-        <button className="bg-red-600 text-white px-12 py-4 rounded-md text-base font-medium hover:bg-[#E07575] transition-all duration-300">
+        <button className="bg-red-600 text-white px-12 py-4 rounded-[4px] text-base font-medium hover:bg-[#E07575] transition-all duration-300">
           View All Products
         </button>
       </div>
+      <div className="border-b border-black/20 mt-[50px]"></div>
     </div>
   );
 }

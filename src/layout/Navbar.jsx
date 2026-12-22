@@ -11,10 +11,10 @@ function Navbar() {
   return (
     <div className="border-b border-black/20">
       <div className="bg-black text-white h-[28px]">
-        <div className="w-[80%] mx-auto h-full grid grid-cols-[1fr_2fr_1fr] items-center">
+        <div className="w-[84%] mx-auto h-full grid grid-cols-[1fr_2fr_1fr] items-center">
           <div></div>
 
-          <p className="text-[10px] tracking-[0.5px] font-[300] whitespace-nowrap ml-[-4px]">
+          <p className="text-[10px] tracking-[0.5px] font-[300]  ">
             Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!{" "}
             <span className=" text-[10px] font-semibold underline cursor-pointer ml-[7px]">
               ShopNow
@@ -69,7 +69,7 @@ function Navbar() {
         </div>
       </div>
 
-      <div className="w-[80%] mx-auto h-[65px] grid grid-cols-[1fr_2fr_1fr] items-center">
+      <div className="w-[84%] mx-auto h-[65px] grid grid-cols-[1fr_2fr_1fr] items-center">
         <h1 className="font-bold text-[20px]">Exclusive</h1>
 
         <ul className="flex items-center gap-7 tracking-[0.5px]  text-[11px]">
