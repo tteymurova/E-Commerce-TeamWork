@@ -1,14 +1,16 @@
 import React from "react";
 import Hero from "../../components/hero/Hero";
-import Flash from "../../components/flashSales/Flash";
 import Delivery from "../../components/delivery/Delivery";
+import Flash from "../../components/flashSales/Flash";
+import BestSeller from "../../components/bestSeller/BestSeller";
 
 function Home() {
   return (
     <>
       <Hero />
-      <Flash />
-      <Delivery/>
+      <Flash/>
+      <BestSeller/>
+      <Delivery />
     </>
   );
 }

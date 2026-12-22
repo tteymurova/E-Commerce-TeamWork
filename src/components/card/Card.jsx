@@ -9,10 +9,16 @@ function Card({ item }) {
 
   return (
     <div className="group bg-white rounded-md overflow-hidden transition-all duration-300 hover:-translate-y-1">
-      <div className="relative h-48 bg-gray-100 flex items-center justify-center">
-        <span className="absolute top-3 left-3 bg-red-600 text-white text-xs px-3 py-1 rounded">
-          {item.discount}
-        </span>
+      <div className="relative h-[210px] bg-gray-100 flex items-center justify-center">
+        {item.isNew ? (
+          <span className="absolute top-3 left-3 bg-green-500 text-white text-xs px-3 py-1 rounded">
+            NEW
+          </span>
+        ) : item.discount ? (
+          <span className="absolute top-3 left-3 bg-red-600 text-white text-xs px-3 py-1 rounded">
+            -{item.discount}%
+          </span>
+        ) : null}
 
         <div className="absolute top-3 right-3 flex flex-col gap-3">
           <button
@@ -36,6 +42,9 @@ function Card({ item }) {
           alt={item.name}
           className="w-[70%] h-[70%] object-contain"
         />
+        <button className="absolute bottom-0 left-0 w-full bg-black text-white py-2 text-sm rounded-b-md font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
+          Add To Cart
+        </button>
       </div>
 
       <div className="py-3">
@@ -45,7 +54,10 @@ function Card({ item }) {
 
         <div className="flex items-center font-bold gap-3 mb-2">
           <span className="text-red-600 text-[15px]">${item.price}</span>
-          <del className="text-gray-400 text-[15px]">${item.oldPrice}</del>
+
+          {item.oldPrice && (
+            <del className="text-gray-400 text-[15px]">${item.oldPrice}</del>
+          )}
         </div>
 
         <div className="flex items-center gap-2">
@@ -57,10 +69,6 @@ function Card({ item }) {
           <span className="text-gray-500 text-sm">({item.reviews})</span>
         </div>
       </div>
-
-      <button className="w-full bg-black text-white py-2 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-gray-800">
-        Add To Cart
-      </button>
     </div>
   );
 }
