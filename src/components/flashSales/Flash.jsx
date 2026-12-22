@@ -63,7 +63,7 @@ function Flash() {
 
   // const [liked, setLiked] = useState(false);
   return (
-    <div className="w-[79%] m-auto pt-[8%]">
+    <div className="w-[79%] m-auto pt-[8%] pb-[5%] border-b border-black/20">
       <div className="flex gap-2 items-center">
         <div className="w-[16px] h-[32px] bg-red-600 rounded-[6px]"></div>
         <p className="text-red-600 font-[600] text-[12px]">Today's</p>
