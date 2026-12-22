@@ -65,18 +65,18 @@ function Flash() {
   return (
     <div className="w-[79%] m-auto pt-[8%]">
       <div className="flex gap-2 items-center">
-        <div className="w-[16px] h-[32px] bg-red-600 rounded-[6px]"></div>
-        <p className="text-red-600 font-[600] text-[12px]">Today's</p>
+        <div className="w-4 h-8 bg-red-600 rounded-md"></div>
+        <p className="text-red-600 font-semibold text-[12px]">Today's</p>
       </div>
 
       <div className="flex items-center justify-between mt-3">
         <div className="flex items-end gap-15">
-          <h1 className="text-[30px] font-[600]">Flash Sales</h1>
+          <h1 className="text-[30px] font-semibold">Flash Sales</h1>
 
           <div className="flex items-end gap-2">
             <div className="flex flex-col">
-              <p className="text-[10px] font-[500]">Days</p>
-              <p className="text-[24px] font-[700]">
+              <p className="text-[10px] font-medium">Days</p>
+              <p className="text-[24px] font-bold">
                 {String(time.days).padStart(2, "0")}
               </p>
             </div>
@@ -84,8 +84,8 @@ function Flash() {
             <span className="text-red-600 text-[22px] font-bold pb-1">:</span>
 
             <div className="flex flex-col">
-              <p className="text-[10px] font-[500]">Hours</p>
-              <p className="text-[24px] font-[700]">
+              <p className="text-[10px] font-medium">Hours</p>
+              <p className="text-[24px] font-bold">
                 {String(time.hours).padStart(2, "0")}
               </p>
             </div>
@@ -93,8 +93,8 @@ function Flash() {
             <span className="text-red-600 text-[22px] font-bold pb-1">:</span>
 
             <div className="flex flex-col">
-              <p className="text-[10px] font-[500]">Minutes</p>
-              <p className="text-[24px] font-[700]">
+              <p className="text-[10px] font-medium">Minutes</p>
+              <p className="text-[24px] font-bold">
                 {String(time.minutes).padStart(2, "0")}
               </p>
             </div>
@@ -102,16 +102,15 @@ function Flash() {
             <span className="text-red-600 text-[22px] font-bold pb-1">:</span>
 
             <div className="flex flex-col">
-              <p className="text-[10px] font-[500]">Seconds</p>
-              <p className="text-[24px] font-[700]">
+              <p className="text-[10px] font-medium">Seconds</p>
+              <p className="text-[24px] font-bold">
                 {String(time.seconds).padStart(2, "0")}
               </p>
             </div>
           </div>
-        </div>
-
+        </div>np
         <div className="flex gap-3">
-          <div className="flex items-center justify-center w-[40px] h-[40px] rounded-full bg-[#F5F5F5] cursor-pointer">
+          <div className="flex items-center justify-center w-10 h-10 rounded-full bg-[#F5F5F5] cursor-pointer">
             <FaArrowLeftLong />
           </div>
 

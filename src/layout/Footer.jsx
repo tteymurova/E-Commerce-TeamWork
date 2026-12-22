@@ -10,9 +10,9 @@ import { FaLinkedinIn } from "react-icons/fa6";
 function Footer() {
   return (
     <>
-      <div className='bg-black w-full h-110 text-white '>
+      <div className='bg-black w-full h-100 mt-7.5 text-white '>
 
-        <div className='box flex p-17.5 gap-21.75'>
+        <div className='box flex w-[79%] m-auto pt-17.5 gap-21.75'>
           <div className=' exs flex flex-col gap-4'>
             <h1 className='text-[24px] font-bold'>Exclusive</h1>
             <h1 className='text-[20px] font-medium'>Subscribe</h1>
@@ -77,10 +77,10 @@ function Footer() {
 
 
 
-      </div> 
-      <div className='w-full h-15 justify-center items-center text-[#878787] bg-black border-t flex gap-[5px]  '>
+      </div>
+      <div className='w-full h-15 justify-center items-center text-[#878787] bg-black border-t flex gap-1.25  '>
         <FaRegCopyright className='opacity-50' />
-       <p className='opacity-50'> Copyright Rimel 2022. All right reserved</p>
+        <p className='opacity-50'> Copyright Rimel 2022. All right reserved</p>
 
       </div>
     </>
