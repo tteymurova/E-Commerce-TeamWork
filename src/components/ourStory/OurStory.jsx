@@ -1,5 +1,5 @@
 import React from 'react'
-
+import { Link } from "react-router-dom";
 
 const metnler = [
   "Launched in 2015, Exclusive is South Asia’s premier online shopping marketplace with an active presence in Bangladesh. Supported by a wide range of tailored marketing, data and service solutions, Exclusive has 10,500 sellers and 300 brands and serves 3 millioons customers across the region.",
@@ -10,7 +10,7 @@ function OurStory() {
   return (
     <main className=" bg-white text-black font-[Poppins,sans-serif] pb-16">
       <nav className="flex gap-2 px-6 pt-8 text-xs lg:pl-[10%]">
-        <a href="/" className="text-gray-500">Home</a>
+        <Link to="/" className="text-gray-500">Home</Link>
         <span className="text-gray-400">/</span>
         <span>About</span>
       </nav>
