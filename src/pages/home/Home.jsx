@@ -4,15 +4,18 @@ import Delivery from "../../components/delivery/Delivery";
 import Music from "../../components/musicExperience/Music";
 import Flash from "../../components/flashSales/Flash";
 import BestSeller from "../../components/bestSeller/BestSeller";
+import Categories from "../../components/browseCategory/Categories";
 
 function Home() {
   return (
     <>
       <Hero />
       <Flash />
+      <Categories/>
       <BestSeller/>
-      <Music/>
+      {/* <Music/> */}
       <Delivery/>
+
  
     
     </>
