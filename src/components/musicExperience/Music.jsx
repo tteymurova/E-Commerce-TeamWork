@@ -1,11 +1,7 @@
-import React from 'react'
+import React from "react";
 
 function Music() {
-  return (
-    <>
-      Kenanin componenti Ugurlar Kenan yaparsinn:)
-    </>
-  )
+  return <div></div>;
 }
 
-export default Music
+export default Music;
