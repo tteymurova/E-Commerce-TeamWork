@@ -5,10 +5,10 @@ import { FaArrowLeftLong, FaArrowRightLong } from "react-icons/fa6";
 function Categories() {
   return (
     <>
-      <div className="w-[83%] m-auto pt-[8%]">
+      <div className="w-[83%] m-auto pt-[5%]">
         <div className="flex gap-2 items-center">
-          <div className="w-4 h-8 bg-red-600 rounded-md"></div>
-          <p className="text-red-600 font-semibold text-[12px]">
+          <div className="w-4 h-8 bg-[#DB4444] rounded-md"></div>
+          <p className="text-[#DB4444] font-semibold text-[12px]">
             Categories
           </p>
         </div>
