@@ -130,7 +130,7 @@ function Navbar() {
         <div className="flex items-center justify-end gap-4">
           <form className="relative flex items-center">
             <input
-              className="w-[180px] h-[28px] pl-3 pr-8 rounded-sm bg-gray-100 text-[10px] outline-none"
+              className="w-[180px] h-[30px] pl-3 pr-8 rounded-sm bg-gray-100 text-[12px] outline-none"
               type="text"
               placeholder="What are you looking for?"
             />

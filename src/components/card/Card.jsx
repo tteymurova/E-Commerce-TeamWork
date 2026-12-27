@@ -8,7 +8,7 @@ function Card({ item }) {
   const [liked, setLiked] = useState(false);
 
   return (
-    <div className="group bg-white rounded-md overflow-hidden transition-all duration-300 hover:-translate-y-1">
+    <div className="group  bg-white rounded-md overflow-hidden transition-all duration-300 hover:-translate-y-1">
       <div className="relative h-[210px] bg-gray-100 flex items-center justify-center">
         {item.isNew ? (
           <span className="absolute top-3 left-3 bg-green-500 text-white text-xs px-3 py-1 rounded">
@@ -65,7 +65,6 @@ function Card({ item }) {
             {"★".repeat(item.rating)}
             {"☆".repeat(5 - item.rating)}
           </div>
-
           <span className="text-gray-500 text-sm">({item.reviews})</span>
         </div>
       </div>
