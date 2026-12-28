@@ -10,7 +10,9 @@
     "rating": 5,
     "reviews": 88,
     "image": "/products/konsol.png",
-    "sections": ["FlashSales"]
+    "sections": ["FlashSales"],
+    "color": [],
+    "description": "Experience smooth and responsive gaming with the HAVIT HV-G92 Gamepad. Designed with comfortable grips, precise controls and an ergonomic shape for an enjoyable gaming experience."
   },
   {
     "id": 2,
@@ -23,12 +25,14 @@
     "rating": 4,
     "reviews": 75,
     "image": "/products/klavyatura.png",
-    "sections": ["FlashSales"]
+    "sections": ["FlashSales"],
+    "color": [],
+    "description": "The AK-900 Wired Keyboard offers a comfortable typing experience with responsive keys and a stylish design. Perfect for gaming, office work and everyday use."
   },
   {
     "id": 3,
     "name": "IPS LCD Gaming Monitor",
-    "category": "Electronics",
+    "category": "Gaming",
     "price": 370,
     "oldPrice": 400,
     "discount": 30,
@@ -36,7 +40,9 @@
     "rating": 5,
     "reviews": 99,
     "image": "/products/monitor.png",
-    "sections": ["FlashSales"]
+    "sections": ["FlashSales"],
+    "color": [],
+    "description": "Enjoy stunning visuals with the IPS LCD Gaming Monitor. Its vibrant colors, sharp image quality and smooth performance make it ideal for gaming and entertainment."
   },
   {
     "id": 4,
@@ -49,7 +55,9 @@
     "rating": 4,
     "reviews": 99,
     "image": "/products/stol.png",
-    "sections": ["FlashSales"]
+    "sections": ["FlashSales"],
+    "color": [],
+    "description": "The S-Series Comfort Chair combines modern style with everyday comfort. Its ergonomic design provides excellent support, making it suitable for home and office use."
   },
   {
     "id": 5,
@@ -62,7 +70,9 @@
     "rating": 5,
     "reviews": 65,
     "image": "/products/cehrayikurtka.png",
-    "sections": ["BestSelling"]
+    "sections": ["BestSelling"],
+    "color": [],
+    "description": "Stay warm and stylish with The North Coat. Featuring a modern design and comfortable fit, this jacket is a great choice for everyday wear during colder days."
   },
   {
     "id": 6,
@@ -75,12 +85,14 @@
     "rating": 4,
     "reviews": 65,
     "image": "/products/guccicanta.png",
-    "sections": ["BestSelling"]
+    "sections": ["BestSelling"],
+    "color": [],
+    "description": "Travel in style with the Gucci Duffle Bag. Combining an elegant appearance with practical storage space, it is perfect for trips, gym sessions and everyday essentials."
   },
   {
     "id": 7,
     "name": "RGB liquid CPU Cooler",
-    "category": "Electronics",
+    "category": "Gaming",
     "price": 160,
     "oldPrice": 170,
     "discount": null,
@@ -88,7 +100,9 @@
     "rating": 4,
     "reviews": 65,
     "image": "/products/aparatura.png",
-    "sections": ["BestSelling"]
+    "sections": ["BestSelling"],
+    "color": [],
+    "description": "Keep your computer running efficiently with the RGB Liquid CPU Cooler. Its cooling performance and customizable RGB lighting combine functionality with a modern gaming setup."
   },
   {
     "id": 8,
@@ -101,7 +115,9 @@
     "rating": 5,
     "reviews": 65,
     "image": "/products/skaf.png",
-    "sections": ["BestSelling"]
+    "sections": ["BestSelling"],
+    "color": [],
+    "description": "Organize your favorite books and decorative items with this Small Bookshelf. Its compact and practical design makes it a perfect addition to any living space."
   },
   {
     "id": 9,
@@ -113,8 +129,10 @@
     "isNew": false,
     "rating": 3,
     "reviews": 35,
-    "image": "/products/dog.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/dog-food.png",
+    "sections": ["ExploreProducts"],
+    "color": [],
+    "description": "Give your dog a tasty and nutritious meal with Breed Dry Dog Food. Designed for everyday feeding, it provides a convenient way to support your pet's daily nutrition."
   },
   {
     "id": 10,
@@ -126,8 +144,10 @@
     "isNew": false,
     "rating": 4,
     "reviews": 95,
-    "image": "/products/camera.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/canon-camera.png",
+    "sections": ["ExploreProducts"],
+    "color": [],
+    "description": "Capture beautiful moments with the CANON EOS DSLR Camera. Featuring excellent image quality and versatile photography capabilities, it is suitable for beginners and photography enthusiasts."
   },
   {
     "id": 11,
@@ -139,8 +159,10 @@
     "isNew": false,
     "rating": 5,
     "reviews": 325,
-    "image": "/products/Laptop.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/asus-laptop.png",
+    "sections": ["ExploreProducts"],
+    "color": [],
+    "description": "Enjoy powerful performance with the ASUS FHD Gaming Laptop. Its Full HD display and gaming-focused design make it suitable for gaming, productivity and everyday tasks."
   },
   {
     "id": 12,
@@ -152,8 +174,10 @@
     "isNew": false,
     "rating": 4,
     "reviews": 145,
-    "image": "/products/krem.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/curology-set.png",
+    "sections": ["ExploreProducts"],
+    "color": [],
+    "description": "Refresh your skincare routine with the Curology Product Set. This collection is designed to help you maintain a simple and effective daily skincare routine."
   },
   {
     "id": 13,
@@ -165,8 +189,10 @@
     "isNew": true,
     "rating": 5,
     "reviews": 65,
-    "image": "/products/car.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/kids-electric-car.png",
+    "sections": ["ExploreProducts"],
+    "color": ["aciqred", "red"],
+    "description": "Make playtime more exciting with the Kids Electric Car. Featuring a stylish design and easy-to-use controls, it offers children an entertaining driving experience."
   },
   {
     "id": 14,
@@ -178,8 +204,10 @@
     "isNew": false,
     "rating": 5,
     "reviews": 35,
-    "image": "/products/Cleats.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/soccer-cleats.png",
+    "sections": ["ExploreProducts"],
+    "color": ["sari", "red"],
+    "description": "Improve your performance on the field with Jr. Zoom Soccer Cleats. Designed for comfort, stability and better traction, these cleats are ideal for young football players."
   },
   {
     "id": 15,
@@ -191,8 +219,10 @@
     "isNew": true,
     "rating": 4,
     "reviews": 55,
-    "image": "/products/USB.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/gp11-gamepad.png",
+    "sections": ["ExploreProducts"],
+    "color": ["qara", "red"],
+    "description": "Enjoy precise and comfortable gaming with the GP11 Shooter USB Gamepad. Its ergonomic design and responsive buttons provide an enjoyable experience for your favorite games."
   },
   {
     "id": 16,
@@ -204,7 +234,9 @@
     "isNew": false,
     "rating": 4,
     "reviews": 55,
-    "image": "/products/Jacket.png",
-    "sections": ["ExploreProducts"]
+    "image": "/products/quilted-jacket.png",
+    "sections": ["ExploreProducts"],
+    "color": ["yasil", "red"],
+    "description": "Add a touch of elegance to your wardrobe with the Quilted Satin Jacket. Its stylish quilted design and comfortable fit make it suitable for casual and fashionable outfits."
   }
 ]

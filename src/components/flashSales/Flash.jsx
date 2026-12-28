@@ -68,10 +68,10 @@ function Flash() {
 
   // const [liked, setLiked] = useState(false);
   return (
-    <div className="w-[80%] m-auto pt-[8%]">
+    <div className="w-[83%] m-auto pt-[8%]">
       <div className="flex gap-2 items-center">
-        <div className="w-4 h-8 bg-red-600 rounded-md"></div>
-        <p className="text-red-600 font-semibold text-[12px]">Today's</p>
+        <div className="w-4 h-8 bg-[#DB4444] rounded-md"></div>
+        <p className="text-[#DB4444] font-semibold text-[12px]">Today's</p>
       </div>
 
       <div className="flex items-center justify-between mt-3">
@@ -86,7 +86,7 @@ function Flash() {
               </p>
             </div>
 
-            <span className="text-red-600 text-[22px] font-bold pb-1">:</span>
+            <span className="text-[#DB4444] text-[22px] font-bold pb-1">:</span>
 
             <div className="flex flex-col">
               <p className="text-[10px] font-medium">Hours</p>
@@ -95,7 +95,7 @@ function Flash() {
               </p>
             </div>
 
-            <span className="text-red-600 text-[22px] font-bold pb-1">:</span>
+            <span className="text-[#DB4444] text-[22px] font-bold pb-1">:</span>
 
             <div className="flex flex-col">
               <p className="text-[10px] font-medium">Minutes</p>
@@ -104,7 +104,7 @@ function Flash() {
               </p>
             </div>
 
-            <span className="text-red-600 text-[22px] font-bold pb-1">:</span>
+            <span className="text-[#DB4444] text-[22px] font-bold pb-1">:</span>
 
             <div className="flex flex-col">
               <p className="text-[10px] font-medium">Seconds</p>
@@ -131,7 +131,7 @@ function Flash() {
         ))}
       </div>
       <div className="flex justify-center mt-10">
-        <button className="bg-red-600 text-white px-12 py-4 rounded-[4px] text-base font-medium hover:bg-[#E07575] transition-all duration-300">
+        <button className="bg-[#DB4444] text-white px-12 py-4 rounded-[4px] text-base font-medium hover:bg-[#E07575] transition-all duration-300">
           View All Products
         </button>
       </div>

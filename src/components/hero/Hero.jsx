@@ -17,7 +17,7 @@ function Hero() {
   }, []);
 
   return (
-    <div className="w-[80%] m-auto grid grid-cols-[1fr_3fr]">
+    <div className="w-[84%] m-auto grid grid-cols-[1fr_3fr]">
       <div className="sidebar w-45 border-r pt-[6%] border-black/20">
         <ul className="leading-9 font-['Poppins'] pr-3 tracking-[0.5px] text-[14px]">
           <li className="flex items-center justify-between">
