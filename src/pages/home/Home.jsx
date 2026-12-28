@@ -14,7 +14,7 @@ function Home() {
       <Flash />
       <Categories/>
       <BestSeller/>
-      {/* <Music/> */}
+      <Music/>
       {/* <OurProducts/> */}
       <Delivery/>
 
