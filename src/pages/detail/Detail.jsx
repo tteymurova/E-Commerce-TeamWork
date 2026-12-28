@@ -1,14 +1,23 @@
 import React, { useState } from 'react'
 import { useLocation } from 'react-router-dom'
-
+import Related from '../../components/related/Related';
+import { Link } from "react-router-dom";
+import Detailing from '../../components/detailing/Detailing';
 function Detail() {
-    const [liked, setLiked] = useState(false);
+  //  const [liked, setLiked] = useState(false);
   
   const location=useLocation()
   const item= location?.state.item
   return (
     <>
-      <div className="group bg-white rounded-md overflow-hidden transition-all duration-300 hover:-translate-y-1">
+     <nav className="flex gap-2 py-8 text-[13px] w-[84%] m-auto">
+        <Link to="/" className="text-gray-500">Home</Link>
+        <span className="text-gray-400">/</span>
+        <span className="text-gray-500">{item.category}</span>
+        <span className="text-gray-400">/</span>
+        <span>{item.name}</span>
+      </nav>
+      {/* <div className="group bg-white rounded-md overflow-hidden transition-all duration-300 hover:-translate-y-1">
       <div className="relative h-48 bg-gray-100 flex items-center justify-center">
         <span className="absolute top-3 left-3 bg-red-500 text-white text-xs px-3 py-1 rounded">
           {item.discount}
@@ -55,7 +64,9 @@ function Detail() {
       <button className="w-full bg-black text-white py-3 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-gray-800">
         Add To Cart
       </button>
-    </div>
+    </div> */}
+    <Detailing/>
+      {item && <Related currentItem={item} />}
     </>
   )
 }
