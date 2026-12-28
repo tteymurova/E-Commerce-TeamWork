@@ -113,7 +113,7 @@
     "isNew": false,
     "rating": 3,
     "reviews": 35,
-    "image": "/products/dog-food.png",
+    "image": "/products/dog.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -126,7 +126,7 @@
     "isNew": false,
     "rating": 4,
     "reviews": 95,
-    "image": "/products/canon-camera.png",
+    "image": "/products/camera.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -139,7 +139,7 @@
     "isNew": false,
     "rating": 5,
     "reviews": 325,
-    "image": "/products/asus-laptop.png",
+    "image": "/products/Laptop.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -152,7 +152,7 @@
     "isNew": false,
     "rating": 4,
     "reviews": 145,
-    "image": "/products/curology-set.png",
+    "image": "/products/krem.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -165,7 +165,7 @@
     "isNew": true,
     "rating": 5,
     "reviews": 65,
-    "image": "/products/kids-electric-car.png",
+    "image": "/products/car.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -178,7 +178,7 @@
     "isNew": false,
     "rating": 5,
     "reviews": 35,
-    "image": "/products/soccer-cleats.png",
+    "image": "/products/Cleats.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -191,7 +191,7 @@
     "isNew": true,
     "rating": 4,
     "reviews": 55,
-    "image": "/products/gp11-gamepad.png",
+    "image": "/products/USB.png",
     "sections": ["ExploreProducts"]
   },
   {
@@ -204,7 +204,7 @@
     "isNew": false,
     "rating": 4,
     "reviews": 55,
-    "image": "/products/quilted-jacket.png",
+    "image": "/products/Jacket.png",
     "sections": ["ExploreProducts"]
   }
 ]
