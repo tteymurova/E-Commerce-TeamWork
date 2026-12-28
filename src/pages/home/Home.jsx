@@ -15,11 +15,9 @@ function Home() {
       <Categories/>
       <BestSeller/>
       <Music/>
-      {/* <OurProducts/> */}
-      <Delivery/>
-
- 
-    
+      <OurProducts/>
+      <Delivery />
+     
     </>
   );
 }
