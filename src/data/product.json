@@ -129,7 +129,7 @@
     "isNew": false,
     "rating": 3,
     "reviews": 35,
-    "image": "/products/dog-food.png",
+    "image": "/products/dog.png",
     "sections": ["ExploreProducts"],
     "color": [],
     "description": "Give your dog a tasty and nutritious meal with Breed Dry Dog Food. Designed for everyday feeding, it provides a convenient way to support your pet's daily nutrition."
@@ -144,7 +144,7 @@
     "isNew": false,
     "rating": 4,
     "reviews": 95,
-    "image": "/products/canon-camera.png",
+    "image": "/products/camera.png",
     "sections": ["ExploreProducts"],
     "color": [],
     "description": "Capture beautiful moments with the CANON EOS DSLR Camera. Featuring excellent image quality and versatile photography capabilities, it is suitable for beginners and photography enthusiasts."
@@ -159,7 +159,7 @@
     "isNew": false,
     "rating": 5,
     "reviews": 325,
-    "image": "/products/asus-laptop.png",
+    "image": "/products/Laptop.png",
     "sections": ["ExploreProducts"],
     "color": [],
     "description": "Enjoy powerful performance with the ASUS FHD Gaming Laptop. Its Full HD display and gaming-focused design make it suitable for gaming, productivity and everyday tasks."
@@ -174,7 +174,7 @@
     "isNew": false,
     "rating": 4,
     "reviews": 145,
-    "image": "/products/curology-set.png",
+    "image": "/products/krem.png",
     "sections": ["ExploreProducts"],
     "color": [],
     "description": "Refresh your skincare routine with the Curology Product Set. This collection is designed to help you maintain a simple and effective daily skincare routine."
@@ -189,7 +189,7 @@
     "isNew": true,
     "rating": 5,
     "reviews": 65,
-    "image": "/products/kids-electric-car.png",
+    "image": "/products/car.png",
     "sections": ["ExploreProducts"],
     "color": ["aciqred", "red"],
     "description": "Make playtime more exciting with the Kids Electric Car. Featuring a stylish design and easy-to-use controls, it offers children an entertaining driving experience."
@@ -204,7 +204,7 @@
     "isNew": false,
     "rating": 5,
     "reviews": 35,
-    "image": "/products/soccer-cleats.png",
+    "image": "/products/Cleats.png",
     "sections": ["ExploreProducts"],
     "color": ["sari", "red"],
     "description": "Improve your performance on the field with Jr. Zoom Soccer Cleats. Designed for comfort, stability and better traction, these cleats are ideal for young football players."
@@ -219,7 +219,7 @@
     "isNew": true,
     "rating": 4,
     "reviews": 55,
-    "image": "/products/gp11-gamepad.png",
+    "image": "/products/USB.png",
     "sections": ["ExploreProducts"],
     "color": ["qara", "red"],
     "description": "Enjoy precise and comfortable gaming with the GP11 Shooter USB Gamepad. Its ergonomic design and responsive buttons provide an enjoyable experience for your favorite games."
@@ -234,7 +234,7 @@
     "isNew": false,
     "rating": 4,
     "reviews": 55,
-    "image": "/products/quilted-jacket.png",
+    "image": "/products/Jacket.png",
     "sections": ["ExploreProducts"],
     "color": ["yasil", "red"],
     "description": "Add a touch of elegance to your wardrobe with the Quilted Satin Jacket. Its stylish quilted design and comfortable fit make it suitable for casual and fashionable outfits."

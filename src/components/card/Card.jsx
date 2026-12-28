@@ -64,7 +64,6 @@ function Card({ item }) {
 
         {item.color && item.color.length > 0 ? (
           <>
-            {/* Color olan card */}
             <div className="flex items-center gap-2">
               <span className="text-[#DB4444] font-semibold text-[15px]">
                 ${item.price}
@@ -99,7 +98,6 @@ function Card({ item }) {
           </>
         ) : item.oldPrice ? (
           <>
-            {/* Color olmayan, oldPrice olan card */}
             <div className="flex items-center font-bold gap-3 mb-2">
               <span className="text-[#DB4444] text-[15px]">
                 ${item.price}
@@ -123,7 +121,6 @@ function Card({ item }) {
           </>
         ) : (
           <>
-            {/* Color və oldPrice olmayan card */}
             <div className="flex items-center gap-2">
               <span className="text-[#DB4444] font-semibold text-[15px]">
                 ${item.price}

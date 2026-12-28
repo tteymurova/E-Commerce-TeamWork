@@ -8,7 +8,7 @@ function OurProducts() {
     );
   return (
     <>
-      <div className="w-[80%] m-auto pt-[5%] mb-[20vh]">
+      <div className="w-[83%] m-auto pt-[5%] mb-[20vh]">
         <div className="flex gap-2 items-center justify-between">
           <div className="flex gap-2 items-center">
             <div className="w-4 h-8 bg-red-600 rounded-md"></div>
